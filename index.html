@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="RDEK Systems designs rapid deploy edge kits: compute, data and AI in one case for work sites with little or no network. Veteran-owned small business in Southport, North Carolina.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='3' y='9' width='26' height='19' rx='4' fill='%23a3161f'/%3E%3Crect x='11' y='4' width='10' height='7' rx='3' fill='none' stroke='%23a3161f' stroke-width='3'/%3E%3C/svg%3E">
+<title>RDEK Systems</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion, held to a sober defense-contractor register
+   IDEA a page from a technical manual: one figure with index numbers and a key
+   PICTURE Figure 1, the kit in its case: laptop, cited answer, manuals loaded, no network
+   COLOUR white ground, ink #10131a, deep red #a3161f leading (logo red), brighter red #e0322b for the one thing that matters
+   TYPE Literata 600 display + Literata text
+   LAYOUT laptop: figure left 60%, title and key in a narrow right column; phone: title, figure, key */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#141112);--ink:light-dark(#161112,#efe9e8);--mute:light-dark(#554c4c,#b3a9a8);--rule:light-dark(#e2dbda,#332b2c);--brand:light-dark(#a3161f,#f2868a);--red:light-dark(#e0322b,#ff6b6f);--tint:light-dark(#f8f1f0,#1f1617);--band:light-dark(#a3161f,#5c0f13);--case:light-dark(#2c3138,#3b424d);--case2:light-dark(#1f2328,#262c34);--edge:light-dark(#4a525d,#5b6471);--alu:light-dark(#c4cad3,#8a929e);--alu2:light-dark(#99a1ac,#646c78);--b2:light-dark(#7a6a68,#7a6a68);--b3:light-dark(#c2b5b2,#9c8f8c)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Literata,Georgia,"Times New Roman",serif;overflow-x:clip}
+a{color:var(--brand)}
+h1,h2,h3{font-weight:600;letter-spacing:-.02em;line-height:1.08;margin:0}
+h1{font-size:clamp(32px,3.4vw,44px)}
+h2{font-size:clamp(28px,2.8vw,36px)}
+h3{font-size:19px;letter-spacing:0;line-height:1.3}
+p{margin:0}
+.band{padding-block:clamp(36px,5vw,72px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin-inline:auto}
+.tint{background:var(--tint)}
+nav{border-bottom:1px solid var(--rule);padding-block:14px;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.mark{display:flex;align-items:center;gap:10px;color:var(--ink);text-decoration:none;font-weight:600;font-size:20px;letter-spacing:-.01em}
+.mark svg{width:30px;height:30px;flex:none}
+.links{display:flex;gap:clamp(14px,2.4vw,32px);font-size:16px}
+.links a{color:var(--ink);text-decoration:none;padding-block:8px}
+.links a:hover{color:var(--brand);text-decoration:underline}
+.hero{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);grid-template-areas:"fig head" "fig key";column-gap:clamp(28px,4vw,56px);row-gap:24px;align-items:start}
+.head{grid-area:head;display:grid;gap:16px}
+.head p{color:var(--mute);max-width:36em}
+.plate{grid-area:fig;margin:0;border:1px solid var(--rule);padding:clamp(12px,2vw,24px);align-self:stretch;display:grid;align-content:center;gap:12px}
+.fig{position:relative;aspect-ratio:820/500}
+.fig svg{position:absolute;inset:0;width:100%;height:100%}
+.n{position:absolute;width:30px;height:30px;margin:-15px 0 0 -15px;border-radius:50%;background:var(--bg);border:2px solid var(--ink);display:grid;place-items:center;font:600 15px/1 Literata,Georgia,serif}
+figcaption{font-size:15px;color:var(--mute)}
+figcaption b{color:var(--ink)}
+.key{grid-area:key;display:grid;gap:22px}
+.key ol{list-style:none;margin:0;padding:0;display:grid;gap:12px;counter-reset:k}
+.key li{counter-increment:k;display:grid;grid-template-columns:30px minmax(0,1fr);gap:12px;font-size:16px;line-height:1.5}
+.key li::before{content:counter(k);width:28px;height:28px;border-radius:50%;border:2px solid var(--ink);display:grid;place-items:center;font-weight:600;font-size:14px}
+.btn{justify-self:start;display:inline-block;background:var(--brand);color:var(--bg);text-decoration:none;font-weight:600;padding:12px 22px;border-radius:4px;min-height:44px}
+.btn:hover{filter:brightness(1.12)}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px)}
+.stack{display:grid;gap:16px;align-content:start}
+.status{display:flex;gap:10px;align-items:baseline;border-top:1px solid var(--rule);padding-top:16px;margin-top:8px}
+.status::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--red);flex:none;transform:translateY(-1px)}
+.rows{display:grid}
+.rows>div{display:grid;gap:4px;padding-block:16px;border-top:1px solid var(--rule)}
+.rows>div:last-child{border-bottom:1px solid var(--rule)}
+.rows p{color:var(--mute);font-size:16px}
+.caps{display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr);border-top:2px solid var(--ink);margin-top:24px}
+.caps dt,.caps dd{padding-block:18px;border-bottom:1px solid var(--rule);margin:0}
+.caps dt{font-weight:600;padding-right:24px}
+.caps dd{color:var(--mute)}
+.facts{display:grid;grid-template-columns:max-content minmax(0,1fr);column-gap:24px;margin:0}
+.facts dt,.facts dd{padding-block:12px;border-top:1px solid var(--rule);margin:0}
+.facts dt{color:var(--mute);font-size:16px}
+.contact{background:var(--band);color:#fff}
+.contact a{color:#fff}
+.contact .mute{color:#f3d9da}
+.contact .btn{background:#fff;color:#a3161f}
+.cbox{display:grid;gap:6px;font-size:18px}
+.cbox .who{font-weight:600}
+footer{font-size:15px;color:var(--mute);padding-block:24px;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px));padding-bottom:max(24px,env(safe-area-inset-bottom,0px))}
+@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr);grid-template-areas:"head" "fig" "key"}.plate{padding:10px}}
+@media(max-width:640px){.two{grid-template-columns:minmax(0,1fr)}.caps{grid-template-columns:minmax(0,1fr)}.caps dt{border-bottom:0;padding-bottom:2px}.caps dd{padding-top:0}.links a:not(.keep){display:none}.n{width:24px;height:24px;margin:-12px 0 0 -12px;font-size:13px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<nav aria-label="Main">
+  <div class="wrap">
+    <a class="mark" href="#top" aria-label="RDEK Systems home">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><rect x="3" y="9" width="26" height="19" rx="4" fill="var(--brand)"/><rect x="11" y="4" width="10" height="7" rx="3" fill="none" stroke="var(--brand)" stroke-width="3"/><rect x="3" y="16" width="26" height="2" fill="var(--bg)"/></svg>
+      RDEK Systems
+    </a>
+    <div class="links">
+      <a href="#kit">The kit</a>
+      <a href="#associate">The Associate</a>
+      <a href="#capabilities">Capabilities</a>
+      <a class="keep" href="contact.html">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<header class="band" id="top">
+  <div class="wrap hero">
+    <div class="head">
+      <h1>Rapid deploy edge kits that run AI with no network.</h1>
+      <p>RDEK Systems designs single-case kits that carry compute, data and AI to work sites with little or no network: shipboard, at forward sites and in secure spaces. Our first application is the RDEK Maintenance Associate. We're a veteran-owned small business in Southport, North Carolina.</p>
+    </div>
+
+    <figure class="plate">
+      <div class="fig">
+        <svg viewBox="0 0 820 500" role="img" aria-label="Illustration of the kit: a laptop in an open rugged case, showing an answer with its source, beside a stack of manuals, with no network.">
+          <defs><clipPath id="cb"><rect x="120" y="296" width="500" height="156" rx="22"/></clipPath></defs>
+          <ellipse cx="370" cy="462" rx="270" ry="12" fill="var(--ink)" opacity=".12"/>
+          <ellipse cx="712" cy="468" rx="74" ry="6" fill="var(--ink)" opacity=".12"/>
+          <rect x="150" y="40" width="440" height="250" rx="26" fill="var(--case)"/>
+          <rect x="150" y="40" width="440" height="10" rx="5" fill="var(--edge)"/>
+          <rect x="168" y="56" width="404" height="220" rx="16" fill="var(--case2)"/>
+          <rect x="170" y="284" width="400" height="12" fill="var(--edge)"/>
+          <g clip-path="url(#cb)">
+            <rect x="120" y="296" width="500" height="156" fill="var(--case)"/>
+            <rect x="120" y="296" width="500" height="14" fill="var(--edge)"/>
+            <rect x="140" y="310" width="460" height="36" rx="6" fill="var(--case2)"/>
+            <rect x="120" y="428" width="500" height="24" fill="var(--case2)" opacity=".7"/>
+            <rect x="565" y="296" width="55" height="156" fill="var(--case2)" opacity=".45"/>
+          </g>
+          <rect x="200" y="362" width="46" height="30" rx="5" fill="var(--edge)"/>
+          <rect x="494" y="362" width="46" height="30" rx="5" fill="var(--edge)"/>
+          <rect x="320" y="374" width="100" height="14" rx="7" fill="var(--case2)"/>
+          <rect x="210" y="72" width="320" height="206" rx="10" fill="#15181d"/>
+          <circle cx="370" cy="79" r="3" fill="#5b6471"/>
+          <rect x="222" y="86" width="296" height="178" rx="3" fill="#f5f7fa"/>
+          <rect x="222" y="86" width="296" height="16" fill="#a3161f"/>
+          <rect x="380" y="112" width="124" height="14" rx="7" fill="#e4dedd"/>
+          <rect x="236" y="136" width="240" height="7" rx="3" fill="#3a404a"/>
+          <rect x="236" y="150" width="262" height="7" rx="3" fill="#3a404a"/>
+          <rect x="236" y="164" width="214" height="7" rx="3" fill="#3a404a"/>
+          <rect x="236" y="178" width="124" height="18" rx="2" fill="#fff" stroke="#c1121f" stroke-width="2"/>
+          <rect x="243" y="184" width="94" height="6" rx="3" fill="#10131a"/>
+          <rect x="236" y="206" width="172" height="24" rx="12" fill="#f6e3e3" stroke="#a3161f" stroke-width="1.5"/>
+          <rect x="247" y="211" width="11" height="14" rx="2" fill="#a3161f"/>
+          <rect x="265" y="213" width="124" height="4" rx="2" fill="#a3161f" opacity=".75"/>
+          <rect x="265" y="220" width="80" height="4" rx="2" fill="#a3161f" opacity=".75"/>
+          <rect x="236" y="242" width="268" height="14" rx="7" fill="none" stroke="#c3cad3" stroke-width="1.5"/>
+          <polygon points="205,278 535,278 572,328 168,328" fill="var(--alu)"/>
+          <polygon points="168,328 572,328 567,337 173,337" fill="var(--alu2)"/>
+          <polygon points="228,284 512,284 528,306 212,306" fill="var(--case)"/>
+          <path d="M224 291H516M220 298H520" stroke="var(--alu2)" stroke-width="1.2"/>
+          <rect x="340" y="311" width="60" height="13" rx="3" fill="var(--alu2)"/>
+          <rect x="650" y="440" width="125" height="22" rx="3" fill="var(--brand)"/>
+          <rect x="645" y="416" width="125" height="24" rx="3" fill="var(--b2)"/>
+          <rect x="655" y="394" width="120" height="22" rx="3" fill="var(--b3)"/>
+          <g fill="#fff" opacity=".85"><rect x="664" y="448" width="40" height="6" rx="2"/><rect x="659" y="425" width="40" height="6" rx="2"/><rect x="669" y="402" width="40" height="6" rx="2"/></g>
+          <path d="M640 428Q604 424 590 366" fill="none" stroke="var(--ink)" stroke-width="2" stroke-dasharray="6 5"/>
+          <polygon points="587,354 580,370 596,368" fill="var(--ink)"/>
+          <g fill="none" stroke-linecap="round">
+            <g stroke="var(--mute)" stroke-width="8"><path d="M677.3 127.3A18 18 0 0 1 702.7 127.3"/><path d="M666 116A34 34 0 0 1 714 116"/><path d="M654.6 104.6A50 50 0 0 1 725.4 104.6"/></g>
+            <path d="M650 96L732 162" stroke="var(--bg)" stroke-width="16"/>
+            <path d="M650 96L732 162" stroke="var(--red)" stroke-width="8"/>
+          </g>
+          <circle cx="690" cy="142" r="6" fill="var(--mute)"/>
+          <g stroke="var(--ink)" stroke-width="1.5"><path d="M370 37V75"/><path d="M75 218H236"/><path d="M75 302L228 296"/><path d="M705 365V392"/><path d="M763 70L728 98"/></g>
+        </svg>
+        <span class="n" style="left:9.15%;top:43.6%">1</span>
+        <span class="n" style="left:9.15%;top:60.4%">2</span>
+        <span class="n" style="left:85.98%;top:70%">3</span>
+        <span class="n" style="left:93.9%;top:12%">4</span>
+        <span class="n" style="left:45.12%;top:5%">5</span>
+      </div>
+      <figcaption><b>Figure 1.</b> A Rapid Deploy Edge Kit: compute, the unit's own data and an application in one case, shown running the RDEK Maintenance Associate. Illustration.</figcaption>
+    </figure>
+
+    <div class="key">
+      <ol>
+        <li><span><b>Application:</b> here, the Maintenance Associate. Every answer cites its document, revision and section.</span></li>
+        <li><span><b>Compute:</b> a standard laptop running open-weight models from U.S. developers. Nothing goes to the cloud.</span></li>
+        <li><span><b>Data:</b> the unit's own manuals, loaded onto the kit and readable even with the model stopped.</span></li>
+        <li>No network connection needed.</li>
+        <li>Secure-space build: camera, microphone and radios disabled. Same software image as the field build.</li>
+      </ol>
+      <a class="btn" href="contact.html">Contact us</a>
+    </div>
+  </div>
+</header>
+
+<section class="band tint" id="kit">
+  <div class="wrap two">
+    <div class="stack">
+      <h2>Rapid Deploy Edge Kits</h2>
+      <p>A Rapid Deploy Edge Kit puts compute, data and AI in a single case, so a unit can run its applications where the network is weak or absent: shipboard, at forward sites and in secure spaces.</p>
+      <p>Each application runs on the device, with no cloud connection, on standard hardware from U.S. and allied-headquartered brands.</p>
+      <p class="status"><span><b>Current work:</b> the kit's architecture and parts list, and its first application in prototype testing.</span></p>
+    </div>
+    <div class="rows">
+      <div><h3>No network, no cloud</h3><p>Models and data live on the kit, so it keeps working with the network down.</p></div>
+      <div><h3>U.S.-origin models</h3><p>Open-weight language models from U.S. developers only. Hardware from U.S. and allied-headquartered brands.</p></div>
+      <div><h3>One software image, two hardware builds</h3><p>A field build, and a secure-space build with camera, microphone and radios disabled.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="associate">
+  <div class="wrap two">
+    <div class="stack">
+      <h2>First application: the RDEK Maintenance Associate</h2>
+      <p>The Associate answers a technician's question from the technician's own manuals, cites the page the answer came from, and runs on a standard laptop with no network connection.</p>
+      <p class="status"><span><b>Current work:</b> prototype in testing on a commodity laptop against public maintenance manuals.</span></p>
+    </div>
+    <div class="rows">
+      <div><h3>It says so when it doesn't know</h3><p>When the library doesn't hold the answer, the Associate tells the technician instead of guessing.</p></div>
+      <div><h3>Exact values, quoted</h3><p>Torque values, limits, part numbers, warnings and cautions are quoted word for word and checked, never generated.</p></div>
+      <div><h3>Manuals stay readable</h3><p>The library is viewable offline, even with the model stopped.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band tint" id="next">
+  <div class="wrap two">
+    <div class="stack">
+      <h2>Where we're going</h2>
+      <p>Next, we're developing kits that do more than answer questions: AI that coordinates sensors and connected hardware at the edge, with no network.</p>
+      <p class="status"><span><b>In development:</b> not yet a product.</span></p>
+    </div>
+    <div class="rows">
+      <div><h3>AI that coordinates connected hardware</h3><p>Sensors and devices attached to the kit, working together on the device, with the operator in control.</p></div>
+      <div><h3>Sensing and RF environment awareness</h3><p>A clearer picture of the local RF environment, built on the kit itself.</p></div>
+      <div><h3>More applications, same kit</h3><p>New applications on the same single-case kit and software image.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="capabilities">
+  <div class="wrap">
+    <h2>Core capabilities</h2>
+    <dl class="caps">
+      <dt>Rugged edge hardware</dt><dd>Architecture and parts list for a single-case edge compute kit.</dd>
+      <dt>On-device language models</dt><dd>Open-weight models from U.S. developers, running on standard laptops and tablets with no cloud connection.</dd>
+      <dt>Disconnected synchronization</dt><dd>Store-and-forward, signed, append-only records that move over intermittent, low-bandwidth links.</dd>
+      <dt>Retrieval with provenance</dt><dd>Answers cite the document, revision and section they came from. Manuals stay viewable offline, even with the model stopped.</dd>
+      <dt>Exact-match verification</dt><dd>Torque values, limits, part numbers, warnings and cautions are quoted from the source and checked, never generated.</dd>
+    </dl>
+  </div>
+</section>
+
+<section class="band tint" id="serve">
+  <div class="wrap">
+    <div class="stack">
+      <h2>Who we serve</h2>
+      <div class="rows">
+        <div><h3>Military units</h3><p>Units working shipboard, at forward sites and in secure spaces, starting with maintainers, including unmanned systems units.</p></div>
+        <div><h3>Commercial operators</h3><p>Maritime, aviation and energy teams whose work sites have poor connectivity.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band contact" id="contact">
+  <div class="wrap">
+    <a class="btn" href="contact.html">Contact us</a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">© 2026 RDEK Systems LLC. RDEK stands for Rapid Deploy Edge Kit.</div>
+</footer>
+
+</body>
+</html>
